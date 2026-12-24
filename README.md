@@ -131,7 +131,7 @@ A primeira letra mostra o que é: como é um `d`, isso é um **diretório**. Dep
 
 **Fase 2: manipulação e bibliotecas básicas**
 - [x] Funções (`def`): isolar pedaços de código para reutilizá-los
-- [ ] Manipulação de textos (métodos de string): `.lower()`, `.upper()`, `.split()` e o operador `in`
+- [x] Manipulação de textos (métodos de string): `.lower()`, `.upper()`, `.split()` e o operador `in`
 - [ ] Expressões regulares (módulo `re`): criar "filtros" para encontrar padrões de texto (como e-mails, IPs e senhas). Esse é um superpoder do analista de segurança
 
 **Fase 3: Python aplicado à segurança**
