@@ -1,0 +1,5 @@
+nome = input('Digite seu nome: ')
+nome1 = input('Digite seu nome: ')
+print(f'|{nome:<20}|')
+print(f'|{nome1:>20}|')
+print(f'|{nome:^20}|')

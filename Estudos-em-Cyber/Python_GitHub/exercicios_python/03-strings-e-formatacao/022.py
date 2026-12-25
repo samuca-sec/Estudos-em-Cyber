@@ -1,0 +1,5 @@
+frase = input("Digite uma frase que tenha espaços no começo e no final: ")
+versao_removida = frase.strip(" ")
+quantia =  len(frase)
+quantia_real = len(versao_removida)
+print(f'A frase com todos os espaços removidos fica: {versao_removida}.  Quantidade de caracteres com espaços: {quantia}.    Quantidade de caracteres sem os espaços: {quantia_real}')

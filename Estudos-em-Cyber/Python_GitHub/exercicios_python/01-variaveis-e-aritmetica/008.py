@@ -1,0 +1,5 @@
+base = float(input("Digite um número: "))
+quadrado = pow(base, 2)
+cubo = pow(base, 3)
+print(quadrado)
+print(cubo)

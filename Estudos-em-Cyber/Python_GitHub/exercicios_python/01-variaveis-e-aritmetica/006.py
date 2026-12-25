@@ -1,0 +1,7 @@
+num1 = int(input("Dgite um número: "))
+num2 = int(input("Dgite mais um número: "))
+num3 = int(input("Dgite mais um número: "))
+maior = max(num1, num2, num3)
+menor = min(num1, num2, num3)
+print(f"O maior desses números é o {maior}")
+print(f"O menor desses número é o {menor}")
