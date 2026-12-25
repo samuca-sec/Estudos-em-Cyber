@@ -6,7 +6,7 @@ while contador >=1:
 
 # -------------------------------------------------------------------------
 
-senha = "calabreso123"
+senha = "root_admim123"
 tentative_senha = ""
 while senha != tentative_senha:
     tentative_senha = input("Digite sua senha: ")
