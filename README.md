@@ -23,7 +23,8 @@ Aqui ficam as minhas anotações e exercícios de estudo para a minha carreira e
 
 ```
 python_conceitos/   anotações com exemplos de cada conceito de Python
-exercicios_py/      exercícios organizados por tema
+exercicios_python/      exercícios organizados por tema
+projetos_py/  nada por enquanto.
 ```
 
 Para rodar um arquivo: `python3 python_conceitos/loops.py` (no Windows, `python` em vez de `python3`).
@@ -119,7 +120,7 @@ A primeira letra mostra o que é: como é um `d`, isso é um **diretório**. Dep
 ### O que já tem neste repositório
 
 - `python_conceitos/`: conceitos iniciais, condicionais, loops, funções, coleções (listas, tuplas e dicionários), módulos e bibliotecas
-- `exercicios_py/`: exercícios de estrutura sequencial, de decisão e (em breve) de repetição
+- `exercicios_python/`: exercícios de estrutura sequencial, de decisão e (em breve) de repetição
 
 ### Roadmap
 
