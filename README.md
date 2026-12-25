@@ -10,7 +10,7 @@ Aqui ficam as minhas anotações e exercícios de estudo para a minha carreira e
 | --- | --- |
 | Linux básico e comandos de rede no terminal | ✅ abaixo |
 | Redes | ✅ abaixo (lista de tópicos) |
-| Python | ✅ abaixo, nas pastas `python_conceitos` e `exercicios_py` |
+| Python | ✅ abaixo, nas pastas `python_conceitos` e `exercicios_python` |
 | Fundamentos da Web | 🔜 em breve |
 | Fundamentos de Segurança | 🔜 em breve |
 | Segurança Web | 🔜 em breve |
